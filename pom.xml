@@ -21,6 +21,7 @@
     <modules>
         <module>matches</module>
         <module>timeline</module>
+        <module>ranking</module>
     </modules>
 
     <properties>

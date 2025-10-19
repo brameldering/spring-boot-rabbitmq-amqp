@@ -24,8 +24,7 @@ public class RabbitConfig {
 
   @Bean
   public TopicExchange matchEventsExchange() {
-    TopicExchange exchange = new TopicExchange(topicExchangeName, true, false);
-    return exchange;
+    return new TopicExchange(topicExchangeName, true, false);
   }
 
   @Bean
